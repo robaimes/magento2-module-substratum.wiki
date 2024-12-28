@@ -1,6 +1,6 @@
 # CLI Command Features
 
-Substratum ships with a slightly custom [`SymfonyStyle`][symfonystyle] class to make writing CLI commands (in my opinion) a bit more streamlined. Magento does actually ship with a `MagentoStyle` class, however it is no longer utilised and is lacking in helper methods.
+Substratum ships with a slightly custom [`SymfonyStyle`][symfonystyle] class to make writing CLI commands (in my opinion) a bit more streamlined.
 
 Some benefits of using a `SymfonyStyle` approach to commands include easy access to:
 
@@ -9,6 +9,8 @@ Some benefits of using a `SymfonyStyle` approach to commands include easy access
 - Helper functions to eliminate repetitive message clutter and provide consistent output
 
 The class can be found at: `Aimes\Substratum\Console\Style\SubstratumStyle`
+
+*Fun fact: Magento does actually ship with a `MagentoStyle` class, however it is no longer utilised and is lacking in helper methods.*
 
 ## Usage
 
