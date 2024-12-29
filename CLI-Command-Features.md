@@ -90,7 +90,7 @@ class Test extends Command
             sleep(1);
         }
 
-        $io->ask('Do you want to continue? [Y/n]');
+        $io->confirm('Do you want to continue?');
 
         $io->choice('Which of the following is your favourite colour?', [
             'red',
@@ -116,7 +116,8 @@ class Test extends Command
 
 This yields the following output:
 
-<img width="964" alt="image" src="https://github.com/user-attachments/assets/3ec80a7a-184f-4153-b867-4ccba1e7b22d" />
+<img width="971" alt="image" src="https://github.com/user-attachments/assets/7d6e3694-3ec4-473c-9bba-dd1d2187b8d4" />
+
 
 
 [symfonystyle]:https://symfony.com/doc/current/console/style.html
