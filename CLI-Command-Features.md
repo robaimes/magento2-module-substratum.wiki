@@ -1,4 +1,4 @@
-# CLI Command Features
+## Overview
 
 Substratum ships with a slightly custom [`SymfonyStyle`][symfonystyle] class to make writing CLI commands (in my opinion) a bit more streamlined.
 
