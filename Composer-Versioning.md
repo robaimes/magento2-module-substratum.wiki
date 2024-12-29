@@ -1,4 +1,4 @@
-# Composer Versioning
+## Overview
 
 > NOTE: This **requires** that the packages is installed via Composer, so cannot be used for packages installed locally via `app/code`.
 
