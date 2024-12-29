@@ -4,7 +4,9 @@
 
 Substratum ships with a rudimentary way to check for package updates via the `composer show` command. Because of this, it also allows to fetch data associated to a specific package if desired.
 
-## Check for updates
+## Usage
+
+### Check for updates
 
 ```php
 use Aimes\Substratum\Model\ComposerVersion;
@@ -25,7 +27,7 @@ public function foo()
 }
 ```
 
-## Get information about a specific package
+### Get information about a specific package
 
 Information about a package can also be obtained via the `Aimes\Substratum\Model\ComposerVersion::getPackageInfo` function, which returns the Composer [JSON schema][json-schema] of the given package in array format. An additional array key `current_version` is also provided for ease of use.
 
