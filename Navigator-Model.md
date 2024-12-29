@@ -1,4 +1,4 @@
-# Navigator Model
+## Overview
 
 Substratum ships with a 'Navigator' model. So called because it utilises features of the `navigator` global object within the browser.
 
