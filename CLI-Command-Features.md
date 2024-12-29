@@ -76,7 +76,6 @@ class Test extends Command
         InputInterface $input,
         OutputInterface $output
     ): int {
-        /** @var AimesStyle $io */
         $io = $this->styleFactory->create([
             'input' => $input,
             'output' => $output,
