@@ -20,6 +20,8 @@ Usage is simple.
 2. Using a Factory, create an instance of the `SubstratumStyle` class
 3. Use the instance helper classes as necessary
 
+Documentation for the majority of helper functions can found on the [Symfony documentation][symfonystyle]. See 'Basic Usage'.
+
 Some example code can be found below, which demonstrates some of the more commonly used helper methods:
 
 ```php
